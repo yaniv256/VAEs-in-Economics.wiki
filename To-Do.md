@@ -9,4 +9,7 @@ To Do:
 - Call back epoch by epoch
 - Launch cluster
 - Yelp reviews (BERT)
+- Add resnet connection to the encoder last layer
+- augmentations
 - 
+
