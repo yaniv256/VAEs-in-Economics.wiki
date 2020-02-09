@@ -1,6 +1,12 @@
-Paper references:
-- Disentangled VAE's (DeepMind 2016): https://arxiv.org/abs/1606.05579
-- Applying disentangled VAE's to RL: DARLA (DeepMind 2017): https://arxiv.org/abs/1707.08475 
-- Original VAE paper (2013): https://arxiv.org/abs/1312.6114
-
-Here's a finance application: https://www.aqr.com/Insights/Research/Working-Paper/Autoencoder-Asset-Pricing-Models
+To Do:
+- Epoch by epoch animation (Shawn)
+- String in 2d (Shawn)
+- A deeper arch
+- Play with drop out
+- Hyper-parameter opt
+- An always uniform practice transform
+- Batch eval of dist correlation
+- Call back epoch by epoch
+- Launch cluster
+- Yelp reviews (BERT)
+- 
