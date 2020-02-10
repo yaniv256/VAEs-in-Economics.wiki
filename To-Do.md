@@ -4,12 +4,11 @@ To Do:
 - A deeper arch
 - Play with drop out
 - Hyper-parameter opt
-- An always uniform practice transform
-- Batch eval of dist correlation
+- An always uniform percentile transform
+- Dist correlation accuracy metric
 - Call back epoch by epoch
 - Launch cluster
 - Yelp reviews (BERT)
-- Add resnet connection to the encoder last layer
-- augmentations
-- 
+- Add Resnet connection to the encoder last layer
+- Augmentations
 
