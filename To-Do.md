@@ -1,6 +1,6 @@
 To Do:
-- Epoch by epoch animation (Shawn)
-- String in 2d (Shawn)
+- Epoch by epoch animation
+- String in 2d
 - A deeper arch
 - Play with drop out
 - Hyper-parameter opt
