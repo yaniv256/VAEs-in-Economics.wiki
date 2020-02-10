@@ -6,9 +6,9 @@ To Do:
 - Hyper-parameter opt
 - An always uniform percentile transform
 - Dist correlation accuracy metric
-- Call back epoch by epoch
+- Plot on callback
 - Launch cluster
-- Yelp reviews (BERT)
+- Yelp reviews, use BERT
 - Add Resnet connection to the encoder last layer
 - Augmentations
 
